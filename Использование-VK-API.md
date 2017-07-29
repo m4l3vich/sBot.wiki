@@ -12,7 +12,7 @@ bot.VK.call('users.get', {user_ids: 1})
 ```JavaScript
 bot.VK.upload('photo', {data: d}, function(r){
   console.log(r) // photo12345_67890
-})
+});
 ```
 
 - **type** - Типа медиафайла, список приведён ниже
